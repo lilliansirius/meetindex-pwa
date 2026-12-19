@@ -1,0 +1,13 @@
+{
+  "id": "/",
+  "name": "MeetIndex",
+  "short_name": "MeetIndex",
+  "description": "Your home for community and creativity.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#151720",
+  "theme_color": "#151720",
+  "icons": []
+}
